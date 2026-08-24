@@ -55,6 +55,7 @@
 | [0217-contains-duplicate](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
@@ -121,6 +122,7 @@
 | [0231-power-of-two](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0389-find-the-difference](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0389-find-the-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Pravin1105/LeetCode-solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Recursion
 |  |
@@ -146,6 +148,7 @@
 | [0229-majority-element-ii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0455-assign-cookies) |
 ## Binary Search
 |  |
@@ -204,6 +207,7 @@
 | [0013-roman-to-integer](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0389-find-the-difference](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0389-find-the-difference) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
