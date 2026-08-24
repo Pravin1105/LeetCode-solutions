@@ -17,6 +17,7 @@
 | [0064-minimum-path-sum](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0120-triangle) |
@@ -112,6 +113,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0231-power-of-two) |
@@ -285,4 +287,8 @@
 |  |
 | ------- |
 | [0274-h-index](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0274-h-index) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
