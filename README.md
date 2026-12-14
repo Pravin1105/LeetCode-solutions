@@ -11,6 +11,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0042-trapping-rain-water) |
+| [0047-permutations-ii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0063-unique-paths-ii) |
@@ -142,6 +143,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0169-majority-element) |
@@ -299,5 +301,6 @@
 ## Backtracking
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Pravin1105/LeetCode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
